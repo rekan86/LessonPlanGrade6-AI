@@ -1,0 +1,6 @@
+flask
+pymysql
+cryptography
+python-docx
+python-dotenv
+requests

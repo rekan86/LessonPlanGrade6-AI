@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Weekly Lesson Planner</title>
+<link rel="stylesheet" href="/static/style.css"></head><body>
+<header><h1>Weekly Lesson Planner</h1><p>Grade 6 Mathematics</p></header><main>
+<section><h2>Week details</h2><div class="grid">
+<label>Teacher<input id="teacher" value="Rekan Ramadhan Salim"></label>
+<label>Subject<input id="subject" value="Mathematics"></label>
+<label>Class<input id="grade" value="Grade 6"></label>
+<label>Week<input id="week" placeholder="11th"></label>
+<label>From<input id="from" type="date"></label>
+<label>To<input id="to" type="date"></label>
+<label>Weekly topic<input id="topic" placeholder="Integers"></label></div></section>
+<section><h2>Daily lessons and examples</h2><div id="lessons"></div>
+<button id="gen">Write my week</button><p id="status" role="status"></p></section>
+<section id="review" hidden><h2>Check and edit</h2><div id="days"></div><button id="dl">Save and download Word</button></section>
+<section><h2>Saved plans</h2><ul id="saved"></ul></section>
+</main><script src="/static/app.js"></script></body></html>
